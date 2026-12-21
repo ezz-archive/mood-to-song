@@ -1,0 +1,3175 @@
+[
+  {
+    "title": "Archie, Marry Me",
+    "artist": "Alvvays",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright guitar pop with an infectious melody and a bittersweet romantic streak.",
+    "query": "Alvvays Archie, Marry Me"
+  },
+  {
+    "title": "Be Sweet",
+    "artist": "Japanese Breakfast",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Colorful synths and upbeat guitar create an energetic, optimistic atmosphere.",
+    "query": "Japanese Breakfast Be Sweet"
+  },
+  {
+    "title": "Vampire Empire",
+    "artist": "Big Thief",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A restless guitar arrangement carries an emotionally complicated relationship.",
+    "query": "Big Thief Vampire Empire"
+  },
+  {
+    "title": "Don't Delete the Kisses",
+    "artist": "Wolf Alice",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Dreamy indie rock captures the excitement and uncertainty of falling for someone.",
+    "query": "Wolf Alice Don't Delete the Kisses"
+  },
+  {
+    "title": "Someday",
+    "artist": "The Strokes",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Loose guitars and a memorable melody feel like looking back on a carefree summer.",
+    "query": "The Strokes Someday"
+  },
+  {
+    "title": "Avant Gardener",
+    "artist": "Courtney Barnett",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Casual storytelling and an unhurried guitar groove make an ordinary day feel oddly vivid.",
+    "query": "Courtney Barnett Avant Gardener"
+  },
+  {
+    "title": "Chosen to Deserve",
+    "artist": "Wednesday",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "Scruffy indie-rock guitars frame a vivid recollection of growing up.",
+    "query": "Wednesday Chosen to Deserve"
+  },
+  {
+    "title": "Pristine",
+    "artist": "Snail Mail",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Catchy guitar melodies contrast with the uncertainty running through the lyrics.",
+    "query": "Snail Mail Pristine"
+  },
+  {
+    "title": "Future Me Hates Me",
+    "artist": "The Beths",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "Energetic power-pop guitars turn romantic self-doubt into something playful.",
+    "query": "The Beths Future Me Hates Me"
+  },
+  {
+    "title": "Circle the Drain",
+    "artist": "Soccer Mommy",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A catchy indie-rock arrangement carries the weight of feeling stuck in a routine.",
+    "query": "Soccer Mommy Circle the Drain"
+  },
+  {
+    "title": "Words",
+    "artist": "Low",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "Minimal instrumentation leaves generous space around its delicate vocal harmonies.",
+    "query": "Low Words"
+  },
+  {
+    "title": "Inside Out",
+    "artist": "Duster",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "Hazy guitars and understated percussion create an intimate, drifting atmosphere.",
+    "query": "Duster Inside Out"
+  },
+  {
+    "title": "Bedside Table",
+    "artist": "Bedhead",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "Interlocking guitars move patiently through a restrained, hypnotic arrangement.",
+    "query": "Bedhead Bedside Table"
+  },
+  {
+    "title": "Katy Song",
+    "artist": "Red House Painters",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "A gradually unfolding ballad gives its melancholy room to breathe.",
+    "query": "Red House Painters Katy Song"
+  },
+  {
+    "title": "D",
+    "artist": "Codeine",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "Sparse guitars and restrained vocals make every small change in the arrangement count.",
+    "query": "Codeine D"
+  },
+  {
+    "title": "Tugboat",
+    "artist": "Galaxie 500",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "Dreamy guitar textures and a gentle rhythm evoke a distant, half-remembered place.",
+    "query": "Galaxie 500 Tugboat"
+  },
+  {
+    "title": "Poison Tree",
+    "artist": "Grouper",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "A fragile vocal floats through a blurred, intimate recording.",
+    "query": "Grouper Poison Tree"
+  },
+  {
+    "title": "Farewell Transmission",
+    "artist": "Songs: Ohia",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "A patient, expansive build turns a reflective folk-rock song into an emotional release.",
+    "query": "Songs Ohia Farewell Transmission"
+  },
+  {
+    "title": "A House in Nebraska",
+    "artist": "Ethel Cain",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "A long, spacious arrangement lets memories of lost youth unfold gradually.",
+    "query": "Ethel Cain A House in Nebraska"
+  },
+  {
+    "title": "Real Death",
+    "artist": "Mount Eerie",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "An exposed recording that places emotional honesty above musical decoration.",
+    "query": "Mount Eerie Real Death"
+  },
+  {
+    "title": "You're So Cool",
+    "artist": "Nicole Dollanganger",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A dreamy melody carries an unsettling story with an unexpectedly catchy pull.",
+    "query": "Nicole Dollanganger You're So Cool"
+  },
+  {
+    "title": "When the Sun Hits",
+    "artist": "Slowdive",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A glowing guitar haze gradually opens into one of shoegaze's most memorable climaxes.",
+    "query": "Slowdive When the Sun Hits"
+  },
+  {
+    "title": "Heaven or Las Vegas",
+    "artist": "Cocteau Twins",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Shimmering guitars and luminous vocals create a buoyant, almost weightless sound.",
+    "query": "Cocteau Twins Heaven or Las Vegas"
+  },
+  {
+    "title": "Space Song",
+    "artist": "Beach House",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A gradual synth swell creates a cinematic atmosphere of longing and distance.",
+    "query": "Beach House Space Song"
+  },
+  {
+    "title": "Fade Into You",
+    "artist": "Mazzy Star",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Hushed vocals and soft guitar textures feel like a distant romantic memory.",
+    "query": "Mazzy Star Fade Into You"
+  },
+  {
+    "title": "When You Sleep",
+    "artist": "My Bloody Valentine",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Blurred vocals and layered guitars create a hypnotic wall of sound.",
+    "query": "My Bloody Valentine When You Sleep"
+  },
+  {
+    "title": "Chinatown",
+    "artist": "Wild Nothing",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Bright synths and jangling guitars carry the warmth of an old summer photograph.",
+    "query": "Wild Nothing Chinatown"
+  },
+  {
+    "title": "Sweetness and Light",
+    "artist": "Lush",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Sparkling guitar layers meet a buoyant rhythm in a bright shoegaze rush.",
+    "query": "Lush Sweetness and Light"
+  },
+  {
+    "title": "Apocalypse",
+    "artist": "Cigarettes After Sex",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Soft-focus guitars and hushed vocals create an intimate, slow-moving atmosphere.",
+    "query": "Cigarettes After Sex Apocalypse"
+  },
+  {
+    "title": "The Trip",
+    "artist": "Still Corners",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A hypnotic rhythm and hazy guitars evoke a drive through an unfamiliar landscape.",
+    "query": "Still Corners The Trip"
+  },
+  {
+    "title": "Love Will Tear Us Apart",
+    "artist": "Joy Division",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "An instantly recognizable bassline carries a bittersweet tension beneath its catchy melody.",
+    "query": "Joy Division Love Will Tear Us Apart"
+  },
+  {
+    "title": "Just Like Heaven",
+    "artist": "The Cure",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Cascading guitars and a bright melody turn romantic longing into an exhilarating pop song.",
+    "query": "The Cure Just Like Heaven"
+  },
+  {
+    "title": "Spellbound",
+    "artist": "Siouxsie and the Banshees",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A sharp, propulsive rhythm gives this dark-edged post-punk song a playful energy.",
+    "query": "Siouxsie and the Banshees Spellbound"
+  },
+  {
+    "title": "Bela Lugosi's Dead",
+    "artist": "Bauhaus",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Sparse percussion and atmospheric guitar establish a defining gothic-rock soundscape.",
+    "query": "Bauhaus Bela Lugosi's Dead"
+  },
+  {
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A driving electronic pulse turns post-punk melancholy into an enduring dance-floor classic.",
+    "query": "New Order Blue Monday"
+  },
+  {
+    "title": "The Killing Moon",
+    "artist": "Echo & the Bunnymen",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A dramatic, spacious arrangement gives its dark romanticism a cinematic scale.",
+    "query": "Echo and the Bunnymen The Killing Moon"
+  },
+  {
+    "title": "Swamp Thing",
+    "artist": "The Chameleons",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Niche",
+    "note": "Layered guitars and a rolling rhythm create a wide, wistful post-punk sound.",
+    "query": "The Chameleons Swamp Thing"
+  },
+  {
+    "title": "Gallowdance",
+    "artist": "Lebanon Hanover",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Niche",
+    "note": "Minimal electronics and detached vocals give the song a stark nocturnal character.",
+    "query": "Lebanon Hanover Gallowdance"
+  },
+  {
+    "title": "Sudno",
+    "artist": "Molchat Doma",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Icy synths and a driving bassline create a tense but danceable atmosphere.",
+    "query": "Molchat Doma Sudno"
+  },
+  {
+    "title": "Enjoy the Silence",
+    "artist": "Depeche Mode",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A polished electronic pulse and restrained vocal turn quiet intimacy into an unforgettable hook.",
+    "query": "Depeche Mode Enjoy the Silence"
+  },
+  {
+    "title": "anything",
+    "artist": "Adrianne Lenker",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "An intimate acoustic song makes ordinary romantic moments feel unusually vivid.",
+    "query": "Adrianne Lenker anything"
+  },
+  {
+    "title": "Mystery of Love",
+    "artist": "Sufjan Stevens",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Delicate acoustic picking and layered vocals capture the tenderness of a fleeting memory.",
+    "query": "Sufjan Stevens Mystery of Love"
+  },
+  {
+    "title": "Between the Bars",
+    "artist": "Elliott Smith",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A delicate fingerpicked arrangement makes the song feel like a private conversation.",
+    "query": "Elliott Smith Between the Bars"
+  },
+  {
+    "title": "Pink Moon",
+    "artist": "Nick Drake",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Bare acoustic guitar and a close vocal create a quiet, almost weightless atmosphere.",
+    "query": "Nick Drake Pink Moon"
+  },
+  {
+    "title": "Blue Ridge Mountains",
+    "artist": "Fleet Foxes",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Layered harmonies and warm acoustic textures create a sense of open space.",
+    "query": "Fleet Foxes Blue Ridge Mountains"
+  },
+  {
+    "title": "Garden Song",
+    "artist": "Phoebe Bridgers",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A soft acoustic arrangement blends dreamlike imagery with reflections on memory and change.",
+    "query": "Phoebe Bridgers Garden Song"
+  },
+  {
+    "title": "Appointments",
+    "artist": "Julien Baker",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A vulnerable vocal gradually expands into an emotionally intense arrangement.",
+    "query": "Julien Baker Appointments"
+  },
+  {
+    "title": "Back, Baby",
+    "artist": "Jessica Pratt",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "A wavering vocal and delicate guitar give the song an old-fashioned, dreamlike quality.",
+    "query": "Jessica Pratt Back, Baby"
+  },
+  {
+    "title": "Naked as We Came",
+    "artist": "Iron & Wine",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Gentle fingerpicked guitar and intimate vocals create a warm, understated folk song.",
+    "query": "Iron and Wine Naked as We Came"
+  },
+  {
+    "title": "Train Song",
+    "artist": "Vashti Bunyan",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "A delicate folk melody evokes a quiet journey through the countryside.",
+    "query": "Vashti Bunyan Train Song"
+  },
+  {
+    "title": "Here's Where the Story Ends",
+    "artist": "The Sundays",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright guitar melodies with a quietly wistful feeling.",
+    "query": "The Sundays Here's Where the Story Ends"
+  },
+  {
+    "title": "New Slang",
+    "artist": "The Shins",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Gentle indie pop with a warm, slightly distant atmosphere.",
+    "query": "The Shins New Slang"
+  },
+  {
+    "title": "There Is a Light That Never Goes Out",
+    "artist": "The Smiths",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Romantic melancholy carried by bright, jangling guitars.",
+    "query": "The Smiths There Is a Light That Never Goes Out"
+  },
+  {
+    "title": "Under the Milky Way",
+    "artist": "The Church",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A hazy guitar atmosphere that feels suspended in time.",
+    "query": "The Church Under the Milky Way"
+  },
+  {
+    "title": "Show Me How",
+    "artist": "Men I Trust",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Soft bass and airy vocals make everything feel unhurried.",
+    "query": "Men I Trust Show Me How"
+  },
+  {
+    "title": "Heaven's on Fire",
+    "artist": "The Radio Dept.",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Shimmering guitars give its melancholy an unexpected lift.",
+    "query": "The Radio Dept Heaven's on Fire"
+  },
+  {
+    "title": "The Night We Met",
+    "artist": "Lord Huron",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A restrained folk arrangement built around longing and regret.",
+    "query": "Lord Huron The Night We Met"
+  },
+  {
+    "title": "Skinny Love",
+    "artist": "Bon Iver",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Fragile vocals and sparse instrumentation leave plenty of space.",
+    "query": "Bon Iver Skinny Love"
+  },
+  {
+    "title": "Linger",
+    "artist": "The Cranberries",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A wistful melody wrapped in soft alternative rock.",
+    "query": "The Cranberries Linger"
+  },
+  {
+    "title": "There She Goes",
+    "artist": "The La's",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A simple, infectious guitar melody with an effortless brightness.",
+    "query": "The La's There She Goes"
+  },
+  {
+    "title": "Love My Way",
+    "artist": "The Psychedelic Furs",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Playful percussion and an instantly recognizable melodic hook.",
+    "query": "The Psychedelic Furs Love My Way"
+  },
+  {
+    "title": "1979",
+    "artist": "The Smashing Pumpkins",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Dreamy alternative rock that feels like looking back on adolescence.",
+    "query": "The Smashing Pumpkins 1979"
+  },
+  {
+    "title": "Heartbeats",
+    "artist": "José González",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "An intimate acoustic arrangement with a quietly persistent rhythm.",
+    "query": "Jose Gonzalez Heartbeats"
+  },
+  {
+    "title": "Bloom",
+    "artist": "The Paper Kites",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Warm acoustic textures create a gentle, intimate atmosphere.",
+    "query": "The Paper Kites Bloom"
+  },
+  {
+    "title": "Big Black Car",
+    "artist": "Gregory Alan Isakov",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "A quiet, spacious folk song with a lingering sense of distance.",
+    "query": "Gregory Alan Isakov Big Black Car"
+  },
+  {
+    "title": "Anchor",
+    "artist": "Novo Amor",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Delicate vocals and swelling instrumentation give it an aching quality.",
+    "query": "Novo Amor Anchor"
+  },
+  {
+    "title": "Coastline",
+    "artist": "Hollow Coves",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "An easygoing acoustic song that feels open and sunlit.",
+    "query": "Hollow Coves Coastline"
+  },
+  {
+    "title": "The Boy with the Arab Strap",
+    "artist": "Belle and Sebastian",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "Playful indie pop with a loose, lively arrangement.",
+    "query": "Belle and Sebastian The Boy with the Arab Strap"
+  },
+  {
+    "title": "Wait",
+    "artist": "M83",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A slow cinematic build that gradually opens into something expansive.",
+    "query": "M83 Wait"
+  },
+  {
+    "title": "Stars Will Fall",
+    "artist": "Duster",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "A hazy, understated arrangement that drifts without demanding attention.",
+    "query": "Duster Stars Will Fall"
+  },
+  {
+    "title": "High and Dry",
+    "artist": "Radiohead",
+    "time": [
+      "Afternoon",
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A restrained guitar melody carries a quiet sense of disappointment.",
+    "query": "Radiohead High and Dry"
+  },
+  {
+    "title": "Nightswimming",
+    "artist": "R.E.M.",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Piano-led and reflective, like remembering a night from years ago.",
+    "query": "R.E.M. Nightswimming"
+  },
+  {
+    "title": "Maps",
+    "artist": "Yeah Yeah Yeahs",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A minimal arrangement gradually turns emotional and vulnerable.",
+    "query": "Yeah Yeah Yeahs Maps"
+  },
+  {
+    "title": "Wake Up",
+    "artist": "Arcade Fire",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A huge communal chorus gives the song an almost celebratory feeling.",
+    "query": "Arcade Fire Wake Up"
+  },
+  {
+    "title": "Read My Mind",
+    "artist": "The Killers",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright synths and guitars frame a restless sense of longing.",
+    "query": "The Killers Read My Mind"
+  },
+  {
+    "title": "Where Is My Mind?",
+    "artist": "Pixies",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "An off-kilter guitar arrangement creates a strangely weightless mood.",
+    "query": "Pixies Where Is My Mind"
+  },
+  {
+    "title": "Vapour Trail",
+    "artist": "Ride",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Layered guitars and a memorable melody make it feel wistfully expansive.",
+    "query": "Ride Vapour Trail"
+  },
+  {
+    "title": "Intro",
+    "artist": "The xx",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A spacious instrumental built around a delicate, repeating guitar figure.",
+    "query": "The xx Intro"
+  },
+  {
+    "title": "Every You Every Me",
+    "artist": "Placebo",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Driving guitars and tense vocals give it a restless romantic edge.",
+    "query": "Placebo Every You Every Me"
+  },
+  {
+    "title": "NYC",
+    "artist": "Interpol",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Niche",
+    "note": "Sparse guitars and subdued vocals create a distant urban atmosphere.",
+    "query": "Interpol NYC"
+  },
+  {
+    "title": "The Drugs Don't Work",
+    "artist": "The Verve",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A gentle arrangement carries a deeply worn-out sense of sadness.",
+    "query": "The Verve The Drugs Don't Work"
+  },
+  {
+    "title": "Lover, You Should've Come Over",
+    "artist": "Jeff Buckley",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "An intimate piano opening grows into an emotionally expansive performance.",
+    "query": "Jeff Buckley Lover You Should've Come Over"
+  },
+  {
+    "title": "Cannonball",
+    "artist": "Damien Rice",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "An understated acoustic song that slowly reveals its emotional weight.",
+    "query": "Damien Rice Cannonball"
+  },
+  {
+    "title": "I Need My Girl",
+    "artist": "The National",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Low vocals and restrained instrumentation give it a private, reflective mood.",
+    "query": "The National I Need My Girl"
+  },
+  {
+    "title": "Sweet Disposition",
+    "artist": "The Temper Trap",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright guitars and an expansive chorus capture a feeling of possibility.",
+    "query": "The Temper Trap Sweet Disposition"
+  },
+  {
+    "title": "Naive",
+    "artist": "The Kooks",
+    "time": [
+      "Afternoon"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A lively indie-rock melody with an uncomplicated, youthful energy.",
+    "query": "The Kooks Naive"
+  },
+  {
+    "title": "A Lack of Color",
+    "artist": "Death Cab for Cutie",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A delicate arrangement gives its regret a clear, sunlit melancholy.",
+    "query": "Death Cab for Cutie A Lack of Color"
+  },
+  {
+    "title": "Slow Show",
+    "artist": "The National",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A measured indie-rock build balances warmth with quiet emotional uncertainty.",
+    "query": "The National Slow Show"
+  },
+  {
+    "title": "Let Down",
+    "artist": "Radiohead",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Layered guitars and a patient rise give the song a suspended, wistful mood.",
+    "query": "Radiohead Let Down"
+  },
+  {
+    "title": "Everybody Hurts",
+    "artist": "R.E.M.",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A gentle alternative-rock arrangement offers comfort without losing its sadness.",
+    "query": "R.E.M. Everybody Hurts"
+  },
+  {
+    "title": "Pictures of You",
+    "artist": "The Cure",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Shimmering guitars frame a longing that feels bright around the edges.",
+    "query": "The Cure Pictures of You"
+  },
+  {
+    "title": "Lucky Man",
+    "artist": "The Verve",
+    "time": [
+      "Afternoon",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A warm guitar-led melody carries a bittersweet sense of reflection.",
+    "query": "The Verve Lucky Man"
+  },
+  {
+    "title": "Please, Please, Please Let Me Get What I Want",
+    "artist": "The Smiths",
+    "time": [
+      "Afternoon",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "A brief, tender arrangement makes its yearning feel understated and direct.",
+    "query": "The Smiths Please, Please, Please Let Me Get What I Want"
+  },
+  {
+    "title": "Paul",
+    "artist": "Big Thief",
+    "time": [
+      "Afternoon",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A restrained indie-folk performance lets unresolved feelings linger.",
+    "query": "Big Thief Paul"
+  },
+  {
+    "title": "Your Dog",
+    "artist": "Soccer Mommy",
+    "time": [
+      "Afternoon",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A sharp guitar sound turns frustration into a forceful alternative-rock release.",
+    "query": "Soccer Mommy Your Dog"
+  },
+  {
+    "title": "Lua",
+    "artist": "Bright Eyes",
+    "time": [
+      "Afternoon",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A sparse acoustic performance gives the song a quiet, late-day vulnerability.",
+    "query": "Bright Eyes Lua"
+  },
+  {
+    "title": "1901",
+    "artist": "Phoenix",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright synths and crisp guitars give the track an immediate rush of energy.",
+    "query": "Phoenix 1901"
+  },
+  {
+    "title": "A-Punk",
+    "artist": "Vampire Weekend",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A compact burst of playful guitar pop with a lively rhythmic drive.",
+    "query": "Vampire Weekend A-Punk"
+  },
+  {
+    "title": "Time to Pretend",
+    "artist": "MGMT",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Glossy synth-pop turns youthful excitement into an expansive singalong.",
+    "query": "MGMT Time to Pretend"
+  },
+  {
+    "title": "Reptilia",
+    "artist": "The Strokes",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Tight guitars and an urgent rhythm make the song feel propulsive and bright.",
+    "query": "The Strokes Reptilia"
+  },
+  {
+    "title": "Somebody Told Me",
+    "artist": "The Killers",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A punchy synth-rock hook gives the track an energetic nighttime lift.",
+    "query": "The Killers Somebody Told Me"
+  },
+  {
+    "title": "Crosses",
+    "artist": "José González",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "Soft fingerpicked guitar creates a clear, unhurried atmosphere.",
+    "query": "José González Crosses"
+  },
+  {
+    "title": "Flightless Bird, American Mouth",
+    "artist": "Iron & Wine",
+    "time": [
+      "Morning",
+      "Evening"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Gentle acoustic layers give the song a warm, open-air stillness.",
+    "query": "Iron & Wine Flightless Bird, American Mouth"
+  },
+  {
+    "title": "Angels",
+    "artist": "The xx",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Minimal guitar and intimate vocals create a spacious, quiet mood.",
+    "query": "The xx Angels"
+  },
+  {
+    "title": "Myth",
+    "artist": "Beach House",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A glowing synth-and-guitar arrangement feels calm without becoming static.",
+    "query": "Beach House Myth"
+  },
+  {
+    "title": "Lauren",
+    "artist": "Men I Trust",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A soft bass groove and airy vocal make the song feel effortlessly relaxed.",
+    "query": "Men I Trust Lauren"
+  },
+  {
+    "title": "The Sea",
+    "artist": "Morcheeba",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A soft groove and airy production settle into a relaxed nighttime drift.",
+    "query": "Morcheeba The Sea"
+  },
+  {
+    "title": "A Walk",
+    "artist": "Tycho",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Sunny"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A clean instrumental pulse and warm synth layers make the track feel open and calm.",
+    "query": "Tycho A Walk"
+  },
+  {
+    "title": "Fake Plastic Trees",
+    "artist": "Radiohead",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A restrained opening gradually gives way to an aching alternative-rock swell.",
+    "query": "Radiohead Fake Plastic Trees"
+  },
+  {
+    "title": "Angeles",
+    "artist": "Elliott Smith",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Delicate guitar picking carries a subdued and unsettled feeling.",
+    "query": "Elliott Smith Angeles"
+  },
+  {
+    "title": "About Today",
+    "artist": "The National",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A patient arrangement builds a heavy atmosphere from very small gestures.",
+    "query": "The National About Today"
+  },
+  {
+    "title": "Last Goodbye",
+    "artist": "Jeff Buckley",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A warm guitar line and expressive vocal hold heartbreak and momentum together.",
+    "query": "Jeff Buckley Last Goodbye"
+  },
+  {
+    "title": "Friday I’m in Love",
+    "artist": "The Cure",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Known",
+    "note": "Bright guitars and an infectious chorus bring an easy sense of optimism.",
+    "query": "The Cure Friday I’m in Love"
+  },
+  {
+    "title": "Dreams",
+    "artist": "The Cranberries",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A buoyant guitar pattern and floating vocal give the song a hopeful lift.",
+    "query": "The Cranberries Dreams"
+  },
+  {
+    "title": "I’m a Cuckoo",
+    "artist": "Belle and Sebastian",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "A playful indie-pop rhythm keeps its melodic charm light on its feet.",
+    "query": "Belle and Sebastian I’m a Cuckoo"
+  },
+  {
+    "title": "Oxford Comma",
+    "artist": "Vampire Weekend",
+    "time": [
+      "Morning",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bouncy guitar and quick percussion give the track a witty, sunny momentum.",
+    "query": "Vampire Weekend Oxford Comma"
+  },
+  {
+    "title": "The Only Living Boy in New York",
+    "artist": "Simon & Garfunkel",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Layered harmonies and a gentle pulse create a quietly uplifting atmosphere.",
+    "query": "Simon & Garfunkel The Only Living Boy in New York"
+  },
+  {
+    "title": "To Be Alone With You",
+    "artist": "Sufjan Stevens",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "A soft acoustic arrangement creates a close, peaceful sense of space.",
+    "query": "Sufjan Stevens To Be Alone With You"
+  },
+  {
+    "title": "Crystalised",
+    "artist": "The xx",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Sparse electronic textures and measured percussion keep the mood cool and composed.",
+    "query": "The xx Crystalised"
+  },
+  {
+    "title": "Into Dust",
+    "artist": "Mazzy Star",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Hushed vocals and a drifting guitar line make the song feel weightless.",
+    "query": "Mazzy Star Into Dust"
+  },
+  {
+    "title": "Alison",
+    "artist": "Slowdive",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Hazy guitars and a gentle melodic pull create a soft-focus calm.",
+    "query": "Slowdive Alison"
+  },
+  {
+    "title": "Keen on Boys",
+    "artist": "The Radio Dept.",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cloudy / Overcast"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A muted beat and blurred guitars give the track a subdued glow.",
+    "query": "The Radio Dept. Keen on Boys"
+  },
+  {
+    "title": "9 Crimes",
+    "artist": "Damien Rice",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Sparse piano and restrained vocals create an intimate, rain-soaked mood.",
+    "query": "Damien Rice 9 Crimes"
+  },
+  {
+    "title": "No Surprises",
+    "artist": "Radiohead",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A delicate lullaby-like arrangement carries a deep undercurrent of sadness.",
+    "query": "Radiohead No Surprises"
+  },
+  {
+    "title": "Youth",
+    "artist": "Daughter",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "Soft guitar and an emotionally direct vocal give the song a fragile intensity.",
+    "query": "Daughter Youth"
+  },
+  {
+    "title": "Re: Stacks",
+    "artist": "Bon Iver",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Bare acoustic textures make the song feel solitary and reflective.",
+    "query": "Bon Iver Re: Stacks"
+  },
+  {
+    "title": "Sorrow",
+    "artist": "The National",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A steady, understated rhythm holds a feeling of quiet emotional exhaustion.",
+    "query": "The National Sorrow"
+  },
+  {
+    "title": "Island in the Sun",
+    "artist": "Weezer",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A relaxed guitar hook gives the song an uncomplicated, bright lift.",
+    "query": "Weezer Island in the Sun"
+  },
+  {
+    "title": "What You Know",
+    "artist": "Two Door Cinema Club",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Clean, fast-moving guitars create an energetic indie-pop rush.",
+    "query": "Two Door Cinema Club What You Know"
+  },
+  {
+    "title": "Take Me Out",
+    "artist": "Franz Ferdinand",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A sharp rhythmic switch turns angular guitar rock into an irresistible dance track.",
+    "query": "Franz Ferdinand Take Me Out"
+  },
+  {
+    "title": "Last Nite",
+    "artist": "The Strokes",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Loose guitars and a memorable hook give the song youthful momentum.",
+    "query": "The Strokes Last Nite"
+  },
+  {
+    "title": "She Moves in Her Own Way",
+    "artist": "The Kooks",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright acoustic strumming and a breezy melody make the track feel carefree.",
+    "query": "The Kooks She Moves in Her Own Way"
+  },
+  {
+    "title": "Let’s Dance to Joy Division",
+    "artist": "The Wombats",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A lively indie-rock chorus turns dark references into an exuberant singalong.",
+    "query": "The Wombats Let’s Dance to Joy Division"
+  },
+  {
+    "title": "Can’t Stand Me Now",
+    "artist": "The Libertines",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Scrappy guitars and a quick rhythm give the song an unruly, upbeat energy.",
+    "query": "The Libertines Can’t Stand Me Now"
+  },
+  {
+    "title": "Banquet",
+    "artist": "Bloc Party",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Tightly wound guitars and driving drums create a kinetic rush.",
+    "query": "Bloc Party Banquet"
+  },
+  {
+    "title": "House of Jealous Lovers",
+    "artist": "The Rapture",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Post-Punk & Goth",
+    "familiarity": "Niche",
+    "note": "A wiry dance-punk groove gives the track a restless, celebratory pulse.",
+    "query": "The Rapture House of Jealous Lovers"
+  },
+  {
+    "title": "Fader",
+    "artist": "The Temper Trap",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "A rising guitar arrangement and expansive chorus create a feeling of release.",
+    "query": "The Temper Trap Fader"
+  },
+  {
+    "title": "VCR",
+    "artist": "The xx",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A delicate guitar pattern and close vocal create an intimate calm.",
+    "query": "The xx VCR"
+  },
+  {
+    "title": "Open",
+    "artist": "Rhye",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Soft percussion and a smooth vocal make the atmosphere feel hushed and fluid.",
+    "query": "Rhye Open"
+  },
+  {
+    "title": "K.",
+    "artist": "Cigarettes After Sex",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "A slow guitar wash and quiet vocal create a soft, suspended mood.",
+    "query": "Cigarettes After Sex K."
+  },
+  {
+    "title": "Zebra",
+    "artist": "Beach House",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A gentle pulse and blurred keyboard textures give the song a dreamy calm.",
+    "query": "Beach House Zebra"
+  },
+  {
+    "title": "Cherry-coloured Funk",
+    "artist": "Cocteau Twins",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Shimmering textures and buoyant vocals create an enveloping, tranquil sound.",
+    "query": "Cocteau Twins Cherry-coloured Funk"
+  },
+  {
+    "title": "Sugar for the Pill",
+    "artist": "Slowdive",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A warm shoegaze melody moves with an unhurried, reflective ease.",
+    "query": "Slowdive Sugar for the Pill"
+  },
+  {
+    "title": "Wild Horses",
+    "artist": "The Sundays",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "Soft vocals and jangling guitars make the song feel gentle and spacious.",
+    "query": "The Sundays Wild Horses"
+  },
+  {
+    "title": "Autumn Sweater",
+    "artist": "Yo La Tengo",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "A relaxed groove and soft-edged guitars settle into a quietly hypnotic mood.",
+    "query": "Yo La Tengo Autumn Sweater"
+  },
+  {
+    "title": "Nothing’s Gonna Hurt You Baby",
+    "artist": "Cigarettes After Sex",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "Hushed vocals and minimal instrumentation create a calm, intimate atmosphere.",
+    "query": "Cigarettes After Sex Nothing’s Gonna Hurt You Baby"
+  },
+  {
+    "title": "The Funeral",
+    "artist": "Band of Horses",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Rainy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A spacious guitar build gives the song a reflective, rain-cloud atmosphere.",
+    "query": "Band of Horses The Funeral"
+  },
+  {
+    "title": "River Man",
+    "artist": "Nick Drake",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A delicate vocal and unusual arrangement create a cool, unsettled atmosphere.",
+    "query": "Nick Drake River Man"
+  },
+  {
+    "title": "Fourth of July",
+    "artist": "Sufjan Stevens",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Sparse electronics and a hushed vocal make the song feel deeply reflective.",
+    "query": "Sufjan Stevens Fourth of July"
+  },
+  {
+    "title": "Seaweed",
+    "artist": "Mount Eerie",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "A stark, minimal arrangement gives the song a raw and wintry stillness.",
+    "query": "Mount Eerie Seaweed"
+  },
+  {
+    "title": "Medicine Bottle",
+    "artist": "Red House Painters",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "Slow-moving guitars and subdued vocals leave a long, heavy emotional aftertaste.",
+    "query": "Red House Painters Medicine Bottle"
+  },
+  {
+    "title": "Sunflower",
+    "artist": "Low",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "Minimal harmonies and patient instrumentation create a cold, restrained beauty.",
+    "query": "Low Sunflower"
+  },
+  {
+    "title": "You",
+    "artist": "Keaton Henson",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "A fragile acoustic performance gives the song a quiet sense of loss.",
+    "query": "Keaton Henson You"
+  },
+  {
+    "title": "Kettering",
+    "artist": "The Antlers",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Known",
+    "note": "A gradual arrangement and distant vocal create a stark, wintry melancholy.",
+    "query": "The Antlers Kettering"
+  },
+  {
+    "title": "The Blower’s Daughter",
+    "artist": "Damien Rice",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Sad / Melancholic"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A restrained acoustic arrangement carries a cool, lingering sense of heartbreak.",
+    "query": "Damien Rice The Blower’s Daughter"
+  },
+  {
+    "title": "White Winter Hymnal",
+    "artist": "Fleet Foxes",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Layered harmonies and a buoyant rhythm make the song feel crisp and bright.",
+    "query": "Fleet Foxes White Winter Hymnal"
+  },
+  {
+    "title": "Chicago",
+    "artist": "Sufjan Stevens",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "A sweeping arrangement turns reflection into an expansive, hopeful chorus.",
+    "query": "Sufjan Stevens Chicago"
+  },
+  {
+    "title": "The Engine Driver",
+    "artist": "The Decemberists",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Niche",
+    "note": "Storytelling vocals and warm acoustic textures give the song a spirited lift.",
+    "query": "The Decemberists The Engine Driver"
+  },
+  {
+    "title": "Such Great Heights",
+    "artist": "The Postal Service",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright electronic percussion and a soaring melody create an unmistakably uplifting feel.",
+    "query": "The Postal Service Such Great Heights"
+  },
+  {
+    "title": "Australia",
+    "artist": "The Shins",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "A bright guitar melody and playful rhythm give the song an easy sense of movement.",
+    "query": "The Shins Australia"
+  },
+  {
+    "title": "Little Talks",
+    "artist": "Of Monsters and Men",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "A lively call-and-response chorus gives the song a communal, adventurous energy.",
+    "query": "Of Monsters and Men Little Talks"
+  },
+  {
+    "title": "Rivers and Roads",
+    "artist": "The Head and the Heart",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Warm harmonies and a gradually growing chorus create a heartfelt lift.",
+    "query": "The Head and the Heart Rivers and Roads"
+  },
+  {
+    "title": "Keep the Car Running",
+    "artist": "Arcade Fire",
+    "time": [
+      "Evening",
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "Driving percussion and urgent guitars make the track feel determined and expansive.",
+    "query": "Arcade Fire Keep the Car Running"
+  },
+  {
+    "title": "July, July!",
+    "artist": "The Decemberists",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Brisk",
+    "genre": "Alt & Indie",
+    "familiarity": "Niche",
+    "note": "A quick, bright folk-rock arrangement brings a playful burst of energy.",
+    "query": "The Decemberists July, July!"
+  },
+  {
+    "title": "The District Sleeps Alone Tonight",
+    "artist": "The Postal Service",
+    "time": [
+      "Late Night"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Happy / Uplifted"
+    ],
+    "pace": "Steady",
+    "genre": "Alt & Indie",
+    "familiarity": "Known",
+    "note": "Bright electronic details and a wistful hook create a quietly buoyant mood.",
+    "query": "The Postal Service The District Sleeps Alone Tonight"
+  },
+  {
+    "title": "Hoppípolla",
+    "artist": "Sigur Rós",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Steady",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Known",
+    "note": "A gradual, luminous build creates a sense of wonder and spacious calm.",
+    "query": "Sigur Rós Hoppípolla"
+  },
+  {
+    "title": "Your Hand in Mine",
+    "artist": "Explosions in the Sky",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Patient instrumental layers unfold into a warm and expansive atmosphere.",
+    "query": "Explosions in the Sky Your Hand in Mine"
+  },
+  {
+    "title": "Window",
+    "artist": "The Album Leaf",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Dream Pop & Shoegaze",
+    "familiarity": "Niche",
+    "note": "Soft electronic textures and gentle repetition create a quiet, floating mood.",
+    "query": "The Album Leaf Window"
+  },
+  {
+    "title": "Take Me Somewhere Nice",
+    "artist": "Mogwai",
+    "time": [
+      "Morning",
+      "Afternoon"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Slowcore & Sadcore",
+    "familiarity": "Niche",
+    "note": "A restrained instrumental arrangement feels spacious, cool, and contemplative.",
+    "query": "Mogwai Take Me Somewhere Nice"
+  },
+  {
+    "title": "To Build a Home",
+    "artist": "The Cinematic Orchestra",
+    "time": [
+      "Evening"
+    ],
+    "weather": [
+      "Cold / Windy"
+    ],
+    "feeling": [
+      "Chill / Calm"
+    ],
+    "pace": "Slow-burn",
+    "genre": "Folk & Acoustic",
+    "familiarity": "Known",
+    "note": "Piano and gradual orchestration create a reflective, cinematic stillness.",
+    "query": "The Cinematic Orchestra To Build a Home"
+  }
+]

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOOD → SONG</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>MOOD → SONG</h1>
+      <p>find a song that suits your current mood</p>
+    </header>
+
+    <section class="panel">
+      <div id="filters" class="filters"></div>
+
+      <div class="actions">
+        <button type="button" id="findBtn" class="btn primary">Find Songs</button>
+        <button type="button" id="resetBtn" class="btn ghost">Reset</button>
+      </div>
+    </section>
+
+    <section id="results" class="results hidden" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <span>Curated by Ez</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
